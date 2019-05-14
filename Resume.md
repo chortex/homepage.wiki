@@ -1,4 +1,3 @@
-# Résumé
 This document explains how HTML and CSS were used to create a web page with a résumé in it.
 
 # ```<head>```
